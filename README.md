@@ -25,7 +25,7 @@ Most of my work happens in a terminal-first setup on bare-metal Debian, writing 
 
 - **[r-touch](https://github.com/Jacob-Dayan/r-touch)** - A fast, cross-platform alternative to GNU `touch` written in Rust, featuring a custom timestamp expression parser and zero-dependency logging. Published on [crates.io](https://crates.io/crates/rtouch) as both a CLI tool and a reusable library crate.
 - **[havax](https://github.com/Jacob-Dayan/havax)** - A modal, Helix-inspired text editor project written in Rust (available on [crates.io](https://crates.io/crates/havax)).
-- **[Vinix](https://github.com/vlang/vinix)** - Open-source contributions to a modern, UNIX-like operating system kernel written in V.
+- **[Vinix](https://github.com/vinixorg/vinix)** - Open-source contributions to a modern, UNIX-like operating system kernel written in V.
 - **[Indie Games](https://jacob-dayan.itch.io)** - Small games and creative experiments published on itch.io.
 
 ---
