@@ -33,7 +33,7 @@ Most of my work happens in a terminal-first setup on bare-metal Debian, writing 
 ## Stack & Environment
 
 - **Languages:** Rust, C, C++, Assembly
-- **Toolchains:** Cargo, GCC, Clang, MSVC
+- **Toolchains:** Cargo, GCC, Clang
 - **OS:** Debian (bare-metal, dual-booted with Windows 11)
 - **Editor:** Helix
 
